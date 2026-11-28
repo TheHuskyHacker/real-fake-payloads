@@ -43,6 +43,7 @@ Real Fake Payloads — weaponized disappointment in .txt format..
 | `payloads/auth-bypass/` | Authentication Bypass — creds that never work |
 | `payloads/deserialization/` | Insecure Deserialization — objects that refuse to cooperate |
 | `payloads/ssrf/` | Server-Side Request Forgery — requests to nowhere |
+| `payloads/dll-loading/` | DLL Sideloading & Injection — libraries that load and immediately give up |
 
 ## How to Use
 

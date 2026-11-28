@@ -1,0 +1,47 @@
+# DLL Sideloading Payloads — Real Fake Payloads
+# These look like legitimate sideloading attacks.
+# They are not. The DLLs are fake. The doors are fake. Everything is fake.
+
+# --- Classic sideloading into trusted binaries ---
+
+# Drop alongside a vulnerable signed binary
+copy notmalware.dll C:\Program Files\TrustedApp\version.dll
+# Narrator: notmalware.dll contained a single function that printed "lol no"
+
+# Hijack a known DLL search order
+copy totally_legit.dll C:\Windows\Temp\cryptbase.dll
+# This DLL's only export is DllMain and it just calls MessageBoxA("Why are you like this?")
+
+# Target a known sideload path
+move payload.dll "C:\Program Files (x86)\VulnerableApp\mscoree.dll"
+# payload.dll has no payload. It has feelings. And they're hurt.
+
+# BGInfo sideloading
+copy evil.dll C:\Windows\Temp\Bginfo64.exe.local\netutils.dll
+# evil.dll is not evil. It is mildly disappointed in your life choices.
+
+# Teams sideloading
+copy stage2.dll "%LOCALAPPDATA%\Microsoft\Teams\current\ffmpeg.dll"
+# stage2 implies there was a stage1. There wasn't. There is no plan.
+
+# OneDrive sideloading
+copy implant.dll "%LOCALAPPDATA%\Microsoft\OneDrive\secur32.dll"
+# The only thing this implant does is write "This door doesn't open" to a temp file
+
+# Slack DLL hijack
+copy beacon.dll "%LOCALAPPDATA%\slack\app-4.35.126\winhttp.dll"
+# This beacon doesn't beacon. It just sits there. Like a fake door.
+
+# DLL proxying setup (forwards real calls, adds "malicious" code)
+# pragma comment(linker, "/export:RealFunction=legit.RealFunction")
+# DllMain() { MessageBoxA(NULL, "You really thought this would work?", "Real Fake DLL", MB_OK); }
+# The proxied function works fine. The malicious part is a popup that judges you.
+
+# WinSxS manifest abuse
+copy fake_manifest.manifest C:\Windows\WinSxS\manifests\x86_notreal.manifest
+copy fake.dll C:\Windows\WinSxS\x86_notreal\comctl32.dll
+# Neither of these files know what they're doing here. Neither do you.
+
+# Phantom DLL sideload (DLL that doesn't exist yet, app tries to load it)
+copy ghost.dll "C:\Program Files\VulnApp\npmproxy.dll"
+# ghost.dll is aptly named because it has no soul and does nothing
