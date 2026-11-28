@@ -1,0 +1,10 @@
+{{7*7}} -- (49. math works. your payload doesnt.)
+{{7*'7'}} -- (7777777. lucky number. unlucky payload.)
+{{'This is a real fake payload. The door is decorative.'}}
+{{'Twig template injection? More like twig template rejection.'}}
+{{dump('your hopes')}} -- (NULL)
+{{'come on down to real fake payloads!'|upper}}
+{{'SHELL'|lower}} -- (renders: shell. but its not a real shell.)
+{{'The only thing filtering here is your disappointment'|raw}}
+{{['real','fake','payload']|join(' ')}}
+{{'door'|replace({'door': 'closed door'})}} -- (all doors are closed doors here)

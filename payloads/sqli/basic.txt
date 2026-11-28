@@ -1,0 +1,20 @@
+' OR 'this door'='doesnt open'--
+' OR 'you'='thought'--
+" OR "nice"="try"--
+' OR '1'='lol no'-- -
+1' OR '1'='not today pal'#
+' UNION SELECT 'this','isnt','gonna','work'--
+' OR 1=0-- sorry bud
+' OR 'hack'='the planet' -- (the planet said no)
+admin' -- just kidding you're not admin
+' DROP TABLE expectations;--
+' OR 'real'='fake'-- payloads baby
+' OR 'door'='closed'--
+' AND 'shell'='not found'--
+1; SELECT 'nothing' FROM 'nowhere'-- -
+' OR ''=''; -- this equals nothing, just like this payload
+') OR ('this'='is fake'--
+' UNION SELECT 'come','on','down','to','real','fake','payloads'--
+' OR 1=1-- LOL SIKE
+" OR "you"="wish"-- -
+'; EXEC xp_kindly_stop_trying --

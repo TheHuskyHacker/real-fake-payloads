@@ -1,0 +1,10 @@
+#<script>alert('DOM-based? More like DONE-based. This aint working.')</script>
+?search=<script>alert('You searched for a shell. We found nothing.')</script>
+?q=<img src=x onerror="alert('The DOM has been manipulated. Your expectations have not.')">
+?redirect=javascript:alert('Redirecting you to: nowhere.')
+?url=javascript:alert('The URL you requested does not exist. Neither does this exploit.')
+?next=javascript:alert('Next stop: disappointment station.')
+?page=<svg onload="alert('Page loaded. Payload did not. Classic.')">
+?name=<details open ontoggle="alert('Your name is now: person who tried a fake payload.')">
+?default=<script>alert('The default setting is failure. Yours and this payloads.')</script>
+?callback=javascript:alert('Callback received. Callback ignored. Have a nice day.')

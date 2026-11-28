@@ -1,0 +1,15 @@
+' UNION SELECT 'no'--
+' UNION SELECT 'nope','nada'--
+' UNION SELECT 'not','gonna','happen'--
+' UNION SELECT 'this','door','doesnt','open'--
+' UNION SELECT 'try','another','door','buddy','please'--
+' UNION SELECT 'real','fake','payload' FROM dual--
+' UNION SELECT table_name,NULL FROM real_fake_doors WHERE working=false--
+' UNION SELECT 'username','password' FROM imaginary_users-- -- (table doesnt exist and neither does your shell)
+' UNION SELECT group_concat('L','O','L'),NULL FROM nothing--
+' UNION SELECT @@version_of_disappointment,NULL--
+' UNION SELECT schema_name,NULL FROM information_schema.fake_tables--
+' UNION SELECT 'come on down to',NULL UNION SELECT 'real fake payloads',NULL--
+' UNION ALL SELECT 'ALL of these','are fake','every single one'--
+-1' UNION SELECT 'negative one? more like negative results'--
+0' UNION SELECT 'zero columns returned. zero shells popped.'--

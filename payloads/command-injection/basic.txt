@@ -1,0 +1,20 @@
+; echo "this is a real fake payload. no shells here."
+; echo "command injected: disappointment"
+; echo "you thought you had RCE? adorable."
+| echo "piped to nowhere. like your exploit."
+| echo "the only thing executing here is my judgment."
+|| echo "OR this works OR it doesnt. spoiler: it doesnt."
+& echo "background process: generating sympathy... done."
+&& echo "this AND that AND none of it works."
+`echo "backtick RCE? backtick NO-C-E."`
+$(echo "dollar sign substitution? more like dollar store payload.")
+; echo "REAL_FAKE_PAYLOAD -- come on down!"
+| echo "ls -la /etc/shadow? lol this isnt a real payload my guy"
+; echo "cat /etc/passwd -- just kidding, have this message instead"
+; echo "id? you are: a person using a fake payload"
+; echo "whoami? youre the person who cloned a joke repo for payloads"
+; echo "uname -a? the kernel is: disappointment 6.1.0-fake"
+&& echo "reverse shell to 10.10.14.1? nah. reverse roast to you? yes."
+|| echo "this OR that. neither works. real fake payloads baby."
+; echo "rm -rf /? absolutely not. this payload doesnt even echo properly."
+$(echo "nested command substitution: still fake, just fancier")

@@ -1,0 +1,15 @@
+admin'-- (you're not admin. you never were.)
+' OR 'access'='denied lol'--
+' OR 1=1-- (one equals one. you still dont have access.)
+admin' OR '1'='1'-- (math is right. auth is wrong. door is fake.)
+' OR ''='-- (empty string equals empty string equals empty shell)
+administrator'-- (even typing the full word didnt help)
+root'-- (you are not root. this is not a real payload.)
+' OR 'open'='sesame'-- (this isnt alibaba and these arent those doors)
+admin') OR ('please'='let me in'-- (asking nicely doesnt work either)
+' OR 'real'='fake' AND 'door'='closed'--
+' UNION SELECT 'admin','P@ssw0rd!' FROM users_that_dont_exist--
+admin"; -- (double quotes wont save you)
+' OR 1=1 LIMIT 1-- (limited to 1 result: failure)
+') OR ('1'='1'-- (parentheses dont make it more real)
+' OR 'payload'='working' -- (payload != working. ever.)

@@ -1,0 +1,11 @@
+php://filter/convert.base64-encode/resource=not-a-real-file.php
+php://filter/convert.base64-encode/resource=this-door-doesnt-open.php
+php://filter/read=string.rot13/resource=still-fake-after-rotation.php
+php://input -- (input: your disappointment. output: more disappointment.)
+data://text/plain,This is a real fake payload. No code execution here.
+data://text/plain;base64,VGhpcyBpcyBhIHJlYWwgZmFrZSBwYXlsb2FkLg== -- (decodes to: This is a real fake payload.)
+expect://echo "expect this: nothing" -- (expect:// is disabled on every sane server anyway)
+phar://uploads/this-is-not-a-shell.jpg/still-fake.php
+zip://uploads/real-fake-payload.zip%23not-a-webshell.php
+php://filter/zlib.deflate/convert.base64-encode/resource=compressed-fakeness.php
+data://text/plain,Come on down to Real Fake Payloads!

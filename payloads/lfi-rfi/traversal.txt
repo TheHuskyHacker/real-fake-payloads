@@ -1,0 +1,18 @@
+../../../etc/this-file-is-fake
+../../../../etc/not-a-real-path
+../../../../../etc/real-fake-payloads.txt
+../../../../../../etc/the-door-is-fake
+../../../../../../../etc/nice-try-though
+....//....//....//etc/still-not-passwd
+..%2f..%2f..%2fetc%2fnope
+..%252f..%252f..%252fetc%252fdouble-encoded-double-fake
+%2e%2e%2f%2e%2e%2f%2e%2e%2fetc%2fcome-on-down
+/etc/real_fake_payload
+/etc/this-isnt-shadow-its-a-shadow-of-a-payload
+/etc/hostname-but-the-host-is-disappointment
+/proc/self/status-is-fake
+/proc/version-of-this-payload-is-not-real
+/var/log/apache2/access-denied-because-fake.log
+/var/log/real-fake-payloads.log
+../../../etc/passwd%00.jpg -- (null byte? more like null result)
+....\/....\/....\/etc/backslash-traversal-to-faketown

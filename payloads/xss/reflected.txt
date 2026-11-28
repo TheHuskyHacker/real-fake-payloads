@@ -1,0 +1,21 @@
+<script>alert('This is a real fake payload. This door does not open.')</script>
+<script>alert('You really thought this was gonna pop? In THIS economy?')</script>
+<script>alert('Congratulations, you played yourself.')</script>
+<script>alert('This payload brought to you by Real Fake Doors.')</script>
+<script>alert('ERROR: Shell not found. Try turning it off and on again.')</script>
+<script>alert('The payload you are trying to reach has been disconnected.')</script>
+<script>alert('lol no.')</script>
+<img src=x onerror="alert('Nice try. This image is as broken as this payload.')">
+<img src=x onerror="alert('You really out here trying img tags in 2026?')">
+<img src=x onerror="alert('This onerror just errors. Thats it. Thats the payload.')">
+<svg onload="alert('SVG stands for Sorry Very Garbage payload.')">
+<svg onload="alert('This SVG loads nothing. Just like your reverse shell.')">
+<body onload="alert('The only thing loading here is your disappointment.')">
+<input onfocus="alert('Focus on something else. Like your OSCP study plan.')" autofocus>
+<details open ontoggle="alert('The only thing toggling is your confidence level.')">
+<marquee onstart="alert('Its 2026 and youre using a marquee tag. Respect.')">
+"><script>alert('You broke out of the quotes but not out of mediocrity.')</script>
+'><script>alert('Single quote breakout? What is this, 2004?')</script>
+"><img src=x onerror="alert('Context escaped. Shell not escaped. Still here.')">
+<iframe src="javascript:alert('This iframe contains nothing. Just like your loot folder.')">
+<a href="javascript:alert('Click here for free V-Bucks. Just kidding. Its nothing.')">click me</a>

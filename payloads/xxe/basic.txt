@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rfp [<!ENTITY xxe "This is a real fake payload. No files were read.">]>
+<door>&xxe;</door>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rfp [<!ENTITY xxe "You thought this XXE was gonna read /etc/passwd? Adorable.">]>
+<door>&xxe;</door>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rfp [<!ENTITY xxe "SYSTEM? The only system here is a system of lies. Fake payload lies.">]>
+<door>&xxe;</door>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rfp [<!ENTITY xxe "Come on down to Real Fake Payloads!">]>
+<door>&xxe;</door>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rfp [<!ENTITY xxe SYSTEM "file:///etc/this-file-does-not-exist-and-neither-does-your-exploit">]>
+<door>&xxe;</door>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rfp [<!ENTITY xxe SYSTEM "http://fakepayload.invalid/xxe-callback-to-nowhere">]>
+<door>&xxe;</door>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rfp [<!ENTITY xxe SYSTEM "http://198.51.100.1/this-ip-doesnt-route-and-your-xxe-doesnt-work">]>
+<door>&xxe;</door>

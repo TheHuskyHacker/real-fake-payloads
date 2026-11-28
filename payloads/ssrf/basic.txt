@@ -1,0 +1,22 @@
+# SSRF Payloads (Real Fake Edition)
+# All targets are reserved IPs (RFC 5737) or reserved TLDs (.invalid, .test)
+# Guaranteed by internet standards to go absolutely nowhere.
+
+http://198.51.100.1 -- (RFC 5737: TEST-NET-2. documentation only. like this payload.)
+http://192.0.2.1 -- (RFC 5737: TEST-NET-1. exists only in examples. like your exploit.)
+http://203.0.113.1 -- (RFC 5737: TEST-NET-3. the trilogy of networks that dont route.)
+http://fakepayload.invalid -- (IANA reserved. will never resolve. ever. guaranteed by the internet itself.)
+http://internal.rfp.test -- (.test TLD. reserved by RFC 2606. your SSRF has been RFC'd.)
+http://198.51.100.1:80 -- (port 80 on an IP that cant route. double fake.)
+http://198.51.100.1:443 -- (HTTPS to nowhere. encrypted nothing.)
+http://198.51.100.1:8080 -- (dev server? dev-astating disappointment.)
+http://198.51.100.1:3000 -- (node app? nope app.)
+http://198.51.100.1:6379 -- (redis? red-is-the-color-of-this-fake-payload.)
+http://198.51.100.1:27017 -- (mongo? more like mon-no.)
+http://[::1] -- (IPv6 localhost. IPv6 lo-calhost. still fake.)
+http://0x7f000001 -- (hex localhost. hex-agonal failure.)
+http://2130706433 -- (decimal localhost. decimating your confidence.)
+http://017700000001 -- (octal localhost. oct-LOL.)
+file:///etc/this-is-not-a-real-file-path-its-a-real-fake-payload
+gopher://198.51.100.1:25/EHLO+realfakepayload -- (gopher in 2026? respect. still fake.)
+dict://198.51.100.1:11211/ -- (dictionary attack? the dictionary says: fake.)

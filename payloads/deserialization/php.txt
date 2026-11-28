@@ -1,0 +1,18 @@
+# PHP Object Injection (Real Fake Edition)
+# These serialize/unserialize patterns look legit but do absolutely nothing.
+
+O:15:"RealFakePayload":1:{s:6:"status";s:4:"fake";}
+O:4:"Door":2:{s:6:"status";s:6:"closed";s:5:"opens";b:0;}
+O:7:"Exploit":1:{s:7:"working";b:0;} -- (working: false. always.)
+a:3:{i:0;s:4:"real";i:1;s:4:"fake";i:2;s:7:"payload";}
+O:4:"User":2:{s:8:"username";s:16:"not-admin-lol";s:7:"isAdmin";b:0;}
+O:5:"Shell":1:{s:4:"type";s:10:"decorative";} -- (its a decorative shell. for display only.)
+
+# phpggc chains (if these were real. theyre not.)
+# phpggc Laravel/RCE1 system "echo real fake payload"
+# phpggc Symfony/RCE4 exec "echo this door does not open"
+# phpggc WordPress/RCE1 system "echo you thought wordpress was gonna help?"
+# phpggc Monolog/RCE1 system "echo mono-log of your failures"
+# phpggc Guzzle/RCE1 system "echo guzzling disappointment"
+
+# The only thing deserializing here is your confidence.

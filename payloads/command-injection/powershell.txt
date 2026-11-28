@@ -1,0 +1,9 @@
+; powershell -e "V3JpdGUtT3V0cHV0ICdUaGlzIGlzIGEgcmVhbCBmYWtlIHBheWxvYWQu'" # (decodes to: Write-Output 'This is a real fake payload.')
+| powershell -c "Write-Host 'You thought this was a PowerShell reverse shell? Nah.'"
+& powershell -c "Write-Host 'Invoke-FakeDoor -Target You -Result Nothing'"
+; powershell -c "$door = 'closed'; Write-Host \"Door status: $door. Always.\""
+| powershell -c "Write-Host 'IEX? More like I-EX-pected nothing and got it.'"
+; powershell -c "Write-Host 'Downloading... nothing. From nowhere. To nowhere.'"
+& powershell -c "Write-Host 'Real Fake Payloads: Now available in PowerShell flavor!'"
+; powershell -c "1..10 | ForEach-Object { Write-Host 'Still not working...' }"
+| powershell -c "Write-Host 'certutil -decode? cert-YOU-til you realize this is fake.'"

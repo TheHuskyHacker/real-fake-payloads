@@ -1,0 +1,9 @@
+' AND extractvalue(1,concat(0x7e,(SELECT 'this is fake')))--
+' AND updatexml(1,concat(0x7e,(SELECT 'still not working')),1)--
+' AND (SELECT 1 FROM (SELECT COUNT(*),concat((SELECT 'nice try tho'),FLOOR(RAND(0)*2))x FROM information_schema.tables GROUP BY x)a)--
+' AND extractvalue(1,concat(0x7e,(SELECT 'error: payload not found')))--
+' AND updatexml(1,concat(0x7e,(SELECT 'this door is decorative only')),1)--
+' AND exp(~(SELECT * FROM (SELECT 'math cant help you here')x))--
+' AND 1=CONVERT(int,(SELECT 'your hopes and dreams'))-- (cannot convert hopes to integer)
+' AND extractvalue(1,concat(0x7e,(SELECT 'come on down to real fake payloads')))--
+' AND updatexml(1,concat(0x7e,(SELECT 'XML? more like XML-no')),1)--

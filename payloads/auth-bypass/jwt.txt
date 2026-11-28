@@ -1,0 +1,22 @@
+# Algorithm None Attack (but its a Real Fake Payload so the algorithm is "nah")
+eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJ0aGlzIGlzIGZha2UiLCJyb2xlIjoibm90LWFkbWluIiwiZG9vciI6ImNsb3NlZCJ9.
+# Decoded header: {"alg":"none","typ":"JWT"}
+# Decoded payload: {"sub":"this is fake","role":"not-admin","door":"closed"}
+
+# Weak Secret Brute Force (these are the secrets and none of them are real)
+realfakepayload
+thisdoordoesntopen
+comeondowntorealfakedoors
+nicetrybuddy
+yourenotgettingin
+thisisnotasecret
+fakesecretforfakepeople
+
+# JWT Claim Tampering (all claims are fake)
+# Change "sub" to "admin" -- (sub remains: "person who uses fake payloads")
+# Change "role" to "admin" -- (role remains: "clown")
+# Set "is_admin" to true -- (is_admin remains: false. forever.)
+# Change "door_status" to "open" -- (door_status remains: "decorative")
+# Set "exp" to 9999999999 -- (this token expires: never. it also works: never.)
+# Change "kid" to: ' UNION SELECT 'lol no' -- (kid says: lol no)
+# Change "jku" to: http://fakepayload.invalid/jwks.json -- (domain cant resolve)

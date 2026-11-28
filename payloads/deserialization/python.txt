@@ -1,0 +1,26 @@
+# Python Pickle Deserialization (Real Fake Edition)
+# These look like pickle payloads but unpickle into disappointment.
+
+import pickle
+import base64
+
+# What you think this does: gives you RCE
+# What it actually does: prints a message about fake doors
+
+class RealFakePayload:
+    def __reduce__(self):
+        return (print, ("This is a real fake payload. The door is decorative.",))
+
+# payload = base64.b64encode(pickle.dumps(RealFakePayload()))
+# gASVPAAAAAAAAACMCGJ1aWx0aW5zlIwFcHJpbnSUk5SMJ1RoaXMgaXMgYSByZWFsIGZha2UgcGF5bG9hZC4=
+
+class FakeDoor:
+    def __reduce__(self):
+        return (print, ("You really tried to unpickle a fake door? Come on down to Real Fake Payloads!",))
+
+class NotAShell:
+    def __reduce__(self):
+        return (print, ("os.system? More like os.fake-system. No shells here.",))
+
+# If you actually unpickle these, all you get is a print statement.
+# Which is more than most pentesters get from their first OSCP attempt.
