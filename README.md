@@ -20,11 +20,13 @@ We got 'em all! XSS payloads! SQL injection payloads! Command injection! Won't e
 
 ## What Is This?
 
-A comedy payload repo. Every payload in here **looks completely legit** — proper syntax, correct structure, the kind of thing you'd copy from a cheatsheet at 2 AM during an OSCP exam. But when you fire them? They don't pop shells. They don't steal cookies. They don't dump databases.
+A comedy payload repo. Every payload in here **looks completely legit** — proper syntax, correct structure, the kind of thing you'd copy-paste from a cheatsheet at 2 AM with Monster Energy coursing through your veins and "Hacker" by Death Grips on loop. But when you fire them? They don't pop shells. They don't steal cookies. They don't dump databases.
 
-They just roast you.
+They just roast you. Personally.
 
-**Real Fake Payloads** — they look like the real thing, but none of these doors open.
+Every payload is a little door. You turn the handle. It doesn't open. You try another one. Doesn't open. You try *another* one — still doesn't open. None of 'em open! But they sure do look like they should.
+
+**Real Fake Payloads** — weaponized disappointment in `.txt` format.
 
 ## Payload Categories
 
