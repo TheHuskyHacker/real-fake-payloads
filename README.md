@@ -48,7 +48,7 @@ Real Fake Payloads — weaponized disappointment in .txt format..
 
 ```bash
 # Clone the repo
-git clone https://github.com/HackingHusky/real-fake-payloads.git
+git clone https://github.com/TheHuksyHacker/real-fake-payloads
 
 # Browse by category
 ls payloads/
